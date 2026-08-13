@@ -32,10 +32,11 @@
 可以给我发邮件联系我~ <yourshizuku@gmail.com> <kakenhi@qq.com>
 
 ### 技术栈
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=&logo=dotnet&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=&logo=swift&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=&logo=rust&logoColor=white)
 
 ### Verification
